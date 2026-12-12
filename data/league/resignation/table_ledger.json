@@ -1,0 +1,557 @@
+{
+  "league": "resign-scenario",
+  "roster": {
+    "name": "resign-scenario",
+    "teams": [
+      {
+        "team_id": "BLUE",
+        "name": "蓝队"
+      },
+      {
+        "team_id": "GOLD",
+        "name": "金队"
+      },
+      {
+        "team_id": "GREEN",
+        "name": "绿队"
+      },
+      {
+        "team_id": "RED",
+        "name": "红队"
+      }
+    ],
+    "players": [
+      {
+        "player_id": "b1",
+        "name": "蓝一",
+        "team_id": "BLUE"
+      },
+      {
+        "player_id": "b2",
+        "name": "蓝二",
+        "team_id": "BLUE"
+      },
+      {
+        "player_id": "g1",
+        "name": "绿一",
+        "team_id": "GREEN"
+      },
+      {
+        "player_id": "g2",
+        "name": "绿二",
+        "team_id": "GREEN"
+      },
+      {
+        "player_id": "r1",
+        "name": "红一",
+        "team_id": "RED"
+      },
+      {
+        "player_id": "r2",
+        "name": "红二",
+        "team_id": "RED"
+      },
+      {
+        "player_id": "y1",
+        "name": "金一",
+        "team_id": "GOLD"
+      },
+      {
+        "player_id": "y2",
+        "name": "金二",
+        "team_id": "GOLD"
+      }
+    ],
+    "fixtures": [
+      {
+        "table": 1,
+        "game_id": "RS-01",
+        "black_player": "r1",
+        "white_player": "b1"
+      },
+      {
+        "table": 2,
+        "game_id": "RS-02",
+        "black_player": "r2",
+        "white_player": "g1"
+      },
+      {
+        "table": 3,
+        "game_id": "RS-03",
+        "black_player": "y1",
+        "white_player": "g2"
+      },
+      {
+        "table": 4,
+        "game_id": "RS-04",
+        "black_player": "b2",
+        "white_player": "y2"
+      }
+    ]
+  },
+  "points_rule": {
+    "win": 2,
+    "draw": 1
+  },
+  "accounts": [
+    {
+      "key": [
+        1,
+        "RS-01"
+      ],
+      "table": 1,
+      "game_id": "RS-01",
+      "state": "CONFIRMED",
+      "outcome": {
+        "table": 1,
+        "game_id": "RS-01",
+        "winner": "B",
+        "reason": "resign",
+        "result_seq": 13,
+        "moves": 12,
+        "board_digest": "aee52d6af2748d0b"
+      },
+      "current": {
+        "slip_id": "PAPER-RS01-2",
+        "table": 1,
+        "game_id": "RS-01",
+        "black_player": "r1",
+        "white_player": "b1",
+        "winner": "W",
+        "reason": "原签误记胜方，裁判长核对现场记谱与签据后更正",
+        "revision": 2,
+        "amends": "PAPER-RS01-1",
+        "signer": "referee",
+        "note": "补签更正：黑胜改白胜",
+        "sig": "658c60047c278155959c8543b29555a9d18169ae17df2ba692d42dcd4897fba4"
+      },
+      "accepted": [
+        {
+          "slip_id": "PAPER-RS01-1",
+          "table": 1,
+          "game_id": "RS-01",
+          "black_player": "r1",
+          "white_player": "b1",
+          "winner": "B",
+          "reason": "resign",
+          "revision": 1,
+          "amends": null,
+          "signer": "referee",
+          "note": "",
+          "sig": "8cc3101caa68af994b041d843fa82932be08b57432f87539601a8a7d59298355"
+        },
+        {
+          "slip_id": "PAPER-RS01-2",
+          "table": 1,
+          "game_id": "RS-01",
+          "black_player": "r1",
+          "white_player": "b1",
+          "winner": "W",
+          "reason": "原签误记胜方，裁判长核对现场记谱与签据后更正",
+          "revision": 2,
+          "amends": "PAPER-RS01-1",
+          "signer": "referee",
+          "note": "补签更正：黑胜改白胜",
+          "sig": "658c60047c278155959c8543b29555a9d18169ae17df2ba692d42dcd4897fba4"
+        }
+      ],
+      "chain": [
+        {
+          "slip_id": "PAPER-RS01-1",
+          "revision": 1,
+          "winner": "B",
+          "disposition": "CONFIRMED",
+          "amends": null
+        },
+        {
+          "slip_id": "PAPER-RS01-2",
+          "revision": 2,
+          "winner": "W",
+          "disposition": "CORRECTED",
+          "amends": "PAPER-RS01-1"
+        }
+      ],
+      "adjustments": [
+        {
+          "kind": "post",
+          "slip_id": "PAPER-RS01-1",
+          "revision": 1,
+          "awards": {
+            "RED": 2
+          },
+          "winner": "B"
+        },
+        {
+          "kind": "reverse",
+          "slip_id": "PAPER-RS01-1",
+          "revision": 1,
+          "awards": {
+            "RED": 2
+          },
+          "winner": "B"
+        },
+        {
+          "kind": "post",
+          "slip_id": "PAPER-RS01-2",
+          "revision": 2,
+          "awards": {
+            "BLUE": 2
+          },
+          "winner": "W"
+        }
+      ]
+    },
+    {
+      "key": [
+        2,
+        "RS-02"
+      ],
+      "table": 2,
+      "game_id": "RS-02",
+      "state": "CONFIRMED",
+      "outcome": {
+        "table": 2,
+        "game_id": "RS-02",
+        "winner": "B",
+        "reason": "resign",
+        "result_seq": 13,
+        "moves": 12,
+        "board_digest": "3cf58a47b9451c51"
+      },
+      "current": {
+        "slip_id": "PAPER-RS02-1",
+        "table": 2,
+        "game_id": "RS-02",
+        "black_player": "r2",
+        "white_player": "g1",
+        "winner": "B",
+        "reason": "resign",
+        "revision": 1,
+        "amends": null,
+        "signer": "referee",
+        "note": "",
+        "sig": "6f38c2848f9b067094036204c74303d5486cc8b7ec09ebf60a77a00d77a5de17"
+      },
+      "accepted": [
+        {
+          "slip_id": "PAPER-RS02-1",
+          "table": 2,
+          "game_id": "RS-02",
+          "black_player": "r2",
+          "white_player": "g1",
+          "winner": "B",
+          "reason": "resign",
+          "revision": 1,
+          "amends": null,
+          "signer": "referee",
+          "note": "",
+          "sig": "6f38c2848f9b067094036204c74303d5486cc8b7ec09ebf60a77a00d77a5de17"
+        }
+      ],
+      "chain": [
+        {
+          "slip_id": "PAPER-RS02-1",
+          "revision": 1,
+          "winner": "B",
+          "disposition": "CONFIRMED",
+          "amends": null
+        }
+      ],
+      "adjustments": [
+        {
+          "kind": "post",
+          "slip_id": "PAPER-RS02-1",
+          "revision": 1,
+          "awards": {
+            "RED": 2
+          },
+          "winner": "B"
+        }
+      ]
+    },
+    {
+      "key": [
+        3,
+        "RS-03"
+      ],
+      "table": 3,
+      "game_id": "RS-03",
+      "state": "CONFIRMED",
+      "outcome": {
+        "table": 3,
+        "game_id": "RS-03",
+        "winner": "W",
+        "reason": "resign",
+        "result_seq": 11,
+        "moves": 10,
+        "board_digest": "010db0c5ca8bdf91"
+      },
+      "current": {
+        "slip_id": "PAPER-RS03-1",
+        "table": 3,
+        "game_id": "RS-03",
+        "black_player": "y1",
+        "white_player": "g2",
+        "winner": "W",
+        "reason": "resign",
+        "revision": 1,
+        "amends": null,
+        "signer": "referee",
+        "note": "",
+        "sig": "b9c6dac11d0ce2dcd2665e3791ac7c2970bd0b1b1317ddfea20a9baf45cd9d8f"
+      },
+      "accepted": [
+        {
+          "slip_id": "PAPER-RS03-1",
+          "table": 3,
+          "game_id": "RS-03",
+          "black_player": "y1",
+          "white_player": "g2",
+          "winner": "W",
+          "reason": "resign",
+          "revision": 1,
+          "amends": null,
+          "signer": "referee",
+          "note": "",
+          "sig": "b9c6dac11d0ce2dcd2665e3791ac7c2970bd0b1b1317ddfea20a9baf45cd9d8f"
+        }
+      ],
+      "chain": [
+        {
+          "slip_id": "PAPER-RS03-1",
+          "revision": 1,
+          "winner": "W",
+          "disposition": "CONFIRMED",
+          "amends": null
+        }
+      ],
+      "adjustments": [
+        {
+          "kind": "post",
+          "slip_id": "PAPER-RS03-1",
+          "revision": 1,
+          "awards": {
+            "GREEN": 2
+          },
+          "winner": "W"
+        }
+      ]
+    },
+    {
+      "key": [
+        4,
+        "RS-04"
+      ],
+      "table": 4,
+      "game_id": "RS-04",
+      "state": "CONFIRMED",
+      "outcome": {
+        "table": 4,
+        "game_id": "RS-04",
+        "winner": "B",
+        "reason": "resign",
+        "result_seq": 15,
+        "moves": 14,
+        "board_digest": "5085b2d8731af76e"
+      },
+      "current": {
+        "slip_id": "PAPER-RS04-1",
+        "table": 4,
+        "game_id": "RS-04",
+        "black_player": "b2",
+        "white_player": "y2",
+        "winner": "B",
+        "reason": "resign",
+        "revision": 1,
+        "amends": null,
+        "signer": "referee",
+        "note": "",
+        "sig": "4b8db1446f0ddd2a7c8063eaaa2dd188db1ccf439104cdaa634bc43f0879ad56"
+      },
+      "accepted": [
+        {
+          "slip_id": "PAPER-RS04-1",
+          "table": 4,
+          "game_id": "RS-04",
+          "black_player": "b2",
+          "white_player": "y2",
+          "winner": "B",
+          "reason": "resign",
+          "revision": 1,
+          "amends": null,
+          "signer": "referee",
+          "note": "",
+          "sig": "4b8db1446f0ddd2a7c8063eaaa2dd188db1ccf439104cdaa634bc43f0879ad56"
+        }
+      ],
+      "chain": [
+        {
+          "slip_id": "PAPER-RS04-1",
+          "revision": 1,
+          "winner": "B",
+          "disposition": "CONFIRMED",
+          "amends": null
+        }
+      ],
+      "adjustments": [
+        {
+          "kind": "post",
+          "slip_id": "PAPER-RS04-1",
+          "revision": 1,
+          "awards": {
+            "BLUE": 2
+          },
+          "winner": "B"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "kind": "OUTCOME_READY",
+      "key": [
+        1,
+        "RS-01"
+      ],
+      "winner": "B",
+      "reason": "resign",
+      "result_seq": 13,
+      "moves": 12,
+      "board_digest": "aee52d6af2748d0b"
+    },
+    {
+      "seq": 2,
+      "kind": "OUTCOME_READY",
+      "key": [
+        2,
+        "RS-02"
+      ],
+      "winner": "B",
+      "reason": "resign",
+      "result_seq": 13,
+      "moves": 12,
+      "board_digest": "3cf58a47b9451c51"
+    },
+    {
+      "seq": 3,
+      "kind": "OUTCOME_READY",
+      "key": [
+        3,
+        "RS-03"
+      ],
+      "winner": "W",
+      "reason": "resign",
+      "result_seq": 11,
+      "moves": 10,
+      "board_digest": "010db0c5ca8bdf91"
+    },
+    {
+      "seq": 4,
+      "kind": "OUTCOME_READY",
+      "key": [
+        4,
+        "RS-04"
+      ],
+      "winner": "B",
+      "reason": "resign",
+      "result_seq": 15,
+      "moves": 14,
+      "board_digest": "5085b2d8731af76e"
+    },
+    {
+      "seq": 5,
+      "kind": "TABLE_CONFIRMED",
+      "key": [
+        1,
+        "RS-01"
+      ],
+      "slip_id": "PAPER-RS01-1",
+      "old_slip_id": null,
+      "old_winner": null,
+      "new_winner": "B",
+      "awards": {
+        "RED": 2
+      },
+      "feed_winner": "B",
+      "feed_consistent": true
+    },
+    {
+      "seq": 6,
+      "kind": "TABLE_CONFIRMED",
+      "key": [
+        2,
+        "RS-02"
+      ],
+      "slip_id": "PAPER-RS02-1",
+      "old_slip_id": null,
+      "old_winner": null,
+      "new_winner": "B",
+      "awards": {
+        "RED": 2
+      },
+      "feed_winner": "B",
+      "feed_consistent": true
+    },
+    {
+      "seq": 7,
+      "kind": "TABLE_CONFIRMED",
+      "key": [
+        4,
+        "RS-04"
+      ],
+      "slip_id": "PAPER-RS04-1",
+      "old_slip_id": null,
+      "old_winner": null,
+      "new_winner": "B",
+      "awards": {
+        "BLUE": 2
+      },
+      "feed_winner": "B",
+      "feed_consistent": true
+    },
+    {
+      "seq": 8,
+      "kind": "SLIP_DUPLICATE",
+      "key": [
+        1,
+        "RS-01"
+      ],
+      "slip_id": "PAPER-RS01-1"
+    },
+    {
+      "seq": 9,
+      "kind": "TABLE_CORRECTED",
+      "key": [
+        1,
+        "RS-01"
+      ],
+      "slip_id": "PAPER-RS01-2",
+      "old_slip_id": "PAPER-RS01-1",
+      "old_winner": "B",
+      "new_winner": "W",
+      "awards": {
+        "BLUE": 2
+      },
+      "feed_winner": "B",
+      "feed_consistent": false
+    },
+    {
+      "seq": 10,
+      "kind": "TABLE_CONFIRMED",
+      "key": [
+        3,
+        "RS-03"
+      ],
+      "slip_id": "PAPER-RS03-1",
+      "old_slip_id": null,
+      "old_winner": null,
+      "new_winner": "W",
+      "awards": {
+        "GREEN": 2
+      },
+      "feed_winner": "W",
+      "feed_consistent": true
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "editions": [
+    {
+      "version": 1,
+      "ledger_seq": 7,
+      "reason": "裁判公示首轮团体排名（旧榜）",
+      "trigger": "referee-round-1",
+      "issued_at": 105988.002321128,
+      "rows": [
+        {
+          "team_id": "RED",
+          "team_name": "红队",
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "draws": 0,
+          "points": 4,
+          "boards": 2,
+          "rank": 1
+        },
+        {
+          "team_id": "BLUE",
+          "team_name": "蓝队",
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "points": 2,
+          "boards": 2,
+          "rank": 2
+        },
+        {
+          "team_id": "GOLD",
+          "team_name": "金队",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "points": 0,
+          "boards": 1,
+          "rank": 3
+        },
+        {
+          "team_id": "GREEN",
+          "team_name": "绿队",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "points": 0,
+          "boards": 1,
+          "rank": 4
+        }
+      ],
+      "rows_hash": "4c9b2add788c59936f6853db3bf678f7d23cfdc112196e66b8589611568f7df9"
+    },
+    {
+      "version": 2,
+      "ledger_seq": 9,
+      "reason": "更正补签后重出受影响团体排名",
+      "trigger": "referee-correction-RS01",
+      "issued_at": 105988.002363295,
+      "rows": [
+        {
+          "team_id": "BLUE",
+          "team_name": "蓝队",
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "draws": 0,
+          "points": 4,
+          "boards": 2,
+          "rank": 1
+        },
+        {
+          "team_id": "RED",
+          "team_name": "红队",
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "points": 2,
+          "boards": 2,
+          "rank": 2
+        },
+        {
+          "team_id": "GOLD",
+          "team_name": "金队",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "points": 0,
+          "boards": 1,
+          "rank": 3
+        },
+        {
+          "team_id": "GREEN",
+          "team_name": "绿队",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "points": 0,
+          "boards": 1,
+          "rank": 4
+        }
+      ],
+      "rows_hash": "d711917cf955811c8d1783bfe27cee94fa33498515ea47826e8bfa858afd2f3d"
+    },
+    {
+      "version": 3,
+      "ledger_seq": 10,
+      "reason": "待签桌RS-03签齐后补入公示",
+      "trigger": "referee-RS03",
+      "issued_at": 105988.002464003,
+      "rows": [
+        {
+          "team_id": "BLUE",
+          "team_name": "蓝队",
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "draws": 0,
+          "points": 4,
+          "boards": 2,
+          "rank": 1
+        },
+        {
+          "team_id": "GREEN",
+          "team_name": "绿队",
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "points": 2,
+          "boards": 2,
+          "rank": 2
+        },
+        {
+          "team_id": "RED",
+          "team_name": "红队",
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "points": 2,
+          "boards": 2,
+          "rank": 3
+        },
+        {
+          "team_id": "GOLD",
+          "team_name": "金队",
+          "played": 2,
+          "wins": 0,
+          "losses": 2,
+          "draws": 0,
+          "points": 0,
+          "boards": 2,
+          "rank": 4
+        }
+      ],
+      "rows_hash": "0b7b4aa91eb8c8e767b4759646e2591e6bb32f6a6db3f3cfdf96132eb2b041d1"
+    }
+  ],
+  "deliveries": [
+    {
+      "version": 1,
+      "rows_hash": "4c9b2add788c59936f6853db3bf678f7d23cfdc112196e66b8589611568f7df9",
+      "rows": [
+        {
+          "team_id": "RED",
+          "team_name": "红队",
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "draws": 0,
+          "points": 4,
+          "boards": 2,
+          "rank": 1
+        },
+        {
+          "team_id": "BLUE",
+          "team_name": "蓝队",
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "points": 2,
+          "boards": 2,
+          "rank": 2
+        },
+        {
+          "team_id": "GOLD",
+          "team_name": "金队",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "points": 0,
+          "boards": 1,
+          "rank": 3
+        },
+        {
+          "team_id": "GREEN",
+          "team_name": "绿队",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "points": 0,
+          "boards": 1,
+          "rank": 4
+        }
+      ],
+      "delivered_at": 105988.002321128
+    },
+    {
+      "version": 2,
+      "rows_hash": "d711917cf955811c8d1783bfe27cee94fa33498515ea47826e8bfa858afd2f3d",
+      "rows": [
+        {
+          "team_id": "BLUE",
+          "team_name": "蓝队",
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "draws": 0,
+          "points": 4,
+          "boards": 2,
+          "rank": 1
+        },
+        {
+          "team_id": "RED",
+          "team_name": "红队",
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "points": 2,
+          "boards": 2,
+          "rank": 2
+        },
+        {
+          "team_id": "GOLD",
+          "team_name": "金队",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "points": 0,
+          "boards": 1,
+          "rank": 3
+        },
+        {
+          "team_id": "GREEN",
+          "team_name": "绿队",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "points": 0,
+          "boards": 1,
+          "rank": 4
+        }
+      ],
+      "delivered_at": 105988.002363295
+    },
+    {
+      "version": 3,
+      "rows_hash": "0b7b4aa91eb8c8e767b4759646e2591e6bb32f6a6db3f3cfdf96132eb2b041d1",
+      "rows": [
+        {
+          "team_id": "BLUE",
+          "team_name": "蓝队",
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "draws": 0,
+          "points": 4,
+          "boards": 2,
+          "rank": 1
+        },
+        {
+          "team_id": "GREEN",
+          "team_name": "绿队",
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "points": 2,
+          "boards": 2,
+          "rank": 2
+        },
+        {
+          "team_id": "RED",
+          "team_name": "红队",
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "points": 2,
+          "boards": 2,
+          "rank": 3
+        },
+        {
+          "team_id": "GOLD",
+          "team_name": "金队",
+          "played": 2,
+          "wins": 0,
+          "losses": 2,
+          "draws": 0,
+          "points": 0,
+          "boards": 2,
+          "rank": 4
+        }
+      ],
+      "delivered_at": 105988.002464003
+    }
+  ]
+}

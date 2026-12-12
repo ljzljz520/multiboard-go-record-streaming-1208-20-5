@@ -1,0 +1,213 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "roster-references-complete",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "paper-and-confirmed-ledger-keys-match",
+      "ok": true,
+      "detail": {
+        "paper_only": [],
+        "confirmed_without_paper": []
+      }
+    },
+    {
+      "name": "pending-signature-tables-have-no-paper",
+      "ok": true,
+      "detail": {
+        "pending": [],
+        "open_unterminal": []
+      }
+    },
+    {
+      "name": "table 1 game RS-01: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-RS01-2",
+        "paper": "PAPER-RS01-2"
+      }
+    },
+    {
+      "name": "table 1 game RS-01: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 1 game RS-01: amendment PAPER-RS01-2 chains to prior receipt",
+      "ok": true,
+      "detail": {
+        "amends": "PAPER-RS01-1",
+        "prior": [
+          "PAPER-RS01-1"
+        ]
+      }
+    },
+    {
+      "name": "table 2 game RS-02: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-RS02-1",
+        "paper": "PAPER-RS02-1"
+      }
+    },
+    {
+      "name": "table 2 game RS-02: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 3 game RS-03: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-RS03-1",
+        "paper": "PAPER-RS03-1"
+      }
+    },
+    {
+      "name": "table 3 game RS-03: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 4 game RS-04: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-RS04-1",
+        "paper": "PAPER-RS04-1"
+      }
+    },
+    {
+      "name": "table 4 game RS-04: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "each confirmed table has exactly one current receipt chain",
+      "ok": true,
+      "detail": {
+        "confirmed_accounts": 4,
+        "paper_keys": 4,
+        "pending_accounts": 0
+      }
+    },
+    {
+      "name": "latest audience ranking matches per-table ledger",
+      "ok": true,
+      "detail": {
+        "ledger_team_points": {
+          "BLUE": 4,
+          "GOLD": 0,
+          "GREEN": 2,
+          "RED": 2
+        },
+        "audience_team_points": {
+          "BLUE": 4,
+          "GREEN": 2,
+          "RED": 2,
+          "GOLD": 0
+        },
+        "ledger_total": 8,
+        "audience_total": 8
+      }
+    },
+    {
+      "name": "audience received every edition exactly once in order",
+      "ok": true,
+      "detail": {
+        "editions": [
+          1,
+          2,
+          3
+        ],
+        "deliveries": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "edition payloads immutable and delivered intact",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "mismatches": [],
+  "summary": {
+    "paper_slips": 5,
+    "paper_table_keys": 4,
+    "ledger_accounts": 4,
+    "confirmed_accounts": 4,
+    "pending_accounts": 0,
+    "edition_count": 3,
+    "delivery_count": 3,
+    "total_points_posted": 8,
+    "team_points": {
+      "BLUE": 4,
+      "GOLD": 0,
+      "GREEN": 2,
+      "RED": 2
+    },
+    "latest_ranking": [
+      {
+        "team_id": "BLUE",
+        "team_name": "蓝队",
+        "played": 2,
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "points": 4,
+        "boards": 2,
+        "rank": 1
+      },
+      {
+        "team_id": "GREEN",
+        "team_name": "绿队",
+        "played": 2,
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "points": 2,
+        "boards": 2,
+        "rank": 2
+      },
+      {
+        "team_id": "RED",
+        "team_name": "红队",
+        "played": 2,
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "points": 2,
+        "boards": 2,
+        "rank": 3
+      },
+      {
+        "team_id": "GOLD",
+        "team_name": "金队",
+        "played": 2,
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "points": 0,
+        "boards": 2,
+        "rank": 4
+      }
+    ]
+  }
+}

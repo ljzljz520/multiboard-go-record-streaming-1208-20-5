@@ -1,0 +1,624 @@
+{
+  "ok": true,
+  "passed": 34,
+  "total": 34,
+  "elapsed_s": 0.08902133299852721,
+  "checks": [
+    {
+      "name": "交错路径与整串路径三检查点状态完全一致",
+      "ok": true,
+      "detail": "{\"after_t7_confirmed\": true, \"after_duplicate\": true, \"after_t12_confirmed\": true}"
+    },
+    {
+      "name": "两张桌的重复签/首签处置一致",
+      "ok": true,
+      "detail": "{\"t7\": true, \"duplicate\": true, \"t12\": true}"
+    },
+    {
+      "name": "半截终局记号交错时两边均未闭合、桌号独立记住",
+      "ok": true,
+      "detail": "{\"both_sessions_open\": true, \"partial_frame_bytes\": {\"7\": 32, \"12\": 32}, \"session_keys\": [[7, \"LT-T07\"], [12, \"LT-T12\"]], \"framer_tables\": [7, 12], \"table_games\": {\"12\": \"LT-T12\", \"7\": \"LT-T07\"}}"
+    },
+    {
+      "name": "一桌先续齐先入账，另一桌半截记号仍持有",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "交错解码与逐桌独立解码逐着一致",
+      "ok": true,
+      "detail": "{\"LT-T07\": {\"board\": true, \"moves\": true, \"rejected\": true}, \"LT-T12\": {\"board\": true, \"moves\": true, \"rejected\": true}}"
+    },
+    {
+      "name": "合法团体分（最终）分毫不差",
+      "ok": true,
+      "detail": "1.TB=2分; 2.TC=2分; 3.TA=0分; 4.TD=0分"
+    },
+    {
+      "name": "待签名单（最终均签齐）一致",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "公示版次一致（各 2 版）",
+      "ok": true,
+      "detail": "counts={'interleaved': 2, 'whole': 2} versions={'interleaved': [1, 2], 'whole': [1, 2]}"
+    },
+    {
+      "name": "重复重发后待签名单仍为桌12（两路径一致）",
+      "ok": true,
+      "detail": "[{\"table\": 12, \"game_id\": \"LT-T12\", \"winner\": \"B\", \"reason\": \"resign\"}]"
+    },
+    {
+      "name": "补签A 仅为重发已收签名 → DUPLICATE 且不产生新版",
+      "ok": true,
+      "detail": "decision=DUPLICATE editions=[1, 2, 3]"
+    },
+    {
+      "name": "补签B 改输赢 → CORRECTED，胜方积分改归蓝队",
+      "ok": true,
+      "detail": "[{\"team_id\": \"RED\", \"team_name\": \"红队\", \"old_rank\": 1, \"new_rank\": 2, \"old_points\": 4, \"new_points\": 2, \"delta_points\": -2}, {\"team_id\": \"BLUE\", \"team_name\": \"蓝队\", \"old_rank\": 2, \"new_rank\": 1, \"old_points\": 2, \"new_points\": 4, \"delta_points\": 2}]"
+    },
+    {
+      "name": "旧公示 v1 原样保留（快照哈希与内容不变）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "更正时点榜单实发 2 版、观众收到 [1,2]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "仍在等签的桌3 保持 PREVIEW 待签，未被更正拖回",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v2 时点三边对账通过（含 1 桌待签）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "桌3 补签后 CONFIRMED 并出 v3，历史版次不被改写",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "补签案落盘三边账重载后对账通过（5 份签据/4 桌/3 版榜单）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/composite_sessions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/distinct_game_ids",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/shared_gid_two_accounts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/table41_points_to_TEAM-16",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/table42_points_to_TEAM-06",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/all_streams_match_standalone_decode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/all_slips_confirmed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/reconciliation_ok",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/edition_count",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round80/total_points_160",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "落盘三边账重载后逐笔对账通过",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "80 份书面签据 ↔ 80 个逐桌账户 ↔ 1 版正式榜单",
+      "ok": true,
+      "detail": "{\"paper_slips\": 80, \"confirmed_accounts\": 80, \"edition_count\": 1, \"total_points_posted\": 160}"
+    },
+    {
+      "name": "共用局号 J-SWAP-07 的两桌分别入账且归真实战队",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "吞吐 ≥ 120 张/秒",
+      "ok": true,
+      "detail": "2357.6/s"
+    },
+    {
+      "name": "公示延迟 P95 ≤ 160 ms",
+      "ok": true,
+      "detail": "p95=0.56 ms"
+    },
+    {
+      "name": "公示延迟最大值 ≤ 160 ms",
+      "ok": true,
+      "detail": "max=2.74 ms"
+    },
+    {
+      "name": "120 张补签全部判定 CORRECTED 并各出一版",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "equivalence": {
+    "match": true,
+    "edition_counts": {
+      "interleaved": 2,
+      "whole": 2
+    },
+    "final_pending": []
+  },
+  "resignation": {
+    "edition_versions": [
+      1,
+      2,
+      3
+    ],
+    "v1_rows": [
+      {
+        "team_id": "RED",
+        "team_name": "红队",
+        "played": 2,
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "points": 4,
+        "boards": 2,
+        "rank": 1
+      },
+      {
+        "team_id": "BLUE",
+        "team_name": "蓝队",
+        "played": 2,
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "points": 2,
+        "boards": 2,
+        "rank": 2
+      },
+      {
+        "team_id": "GOLD",
+        "team_name": "金队",
+        "played": 1,
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "points": 0,
+        "boards": 1,
+        "rank": 3
+      },
+      {
+        "team_id": "GREEN",
+        "team_name": "绿队",
+        "played": 1,
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "points": 0,
+        "boards": 1,
+        "rank": 4
+      }
+    ],
+    "v2_rows": [
+      {
+        "team_id": "BLUE",
+        "team_name": "蓝队",
+        "played": 2,
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "points": 4,
+        "boards": 2,
+        "rank": 1
+      },
+      {
+        "team_id": "RED",
+        "team_name": "红队",
+        "played": 2,
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "points": 2,
+        "boards": 2,
+        "rank": 2
+      },
+      {
+        "team_id": "GOLD",
+        "team_name": "金队",
+        "played": 1,
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "points": 0,
+        "boards": 1,
+        "rank": 3
+      },
+      {
+        "team_id": "GREEN",
+        "team_name": "绿队",
+        "played": 1,
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "points": 0,
+        "boards": 1,
+        "rank": 4
+      }
+    ],
+    "diff_v1_v2": [
+      {
+        "team_id": "RED",
+        "team_name": "红队",
+        "old_rank": 1,
+        "new_rank": 2,
+        "old_points": 4,
+        "new_points": 2,
+        "delta_points": -2
+      },
+      {
+        "team_id": "BLUE",
+        "team_name": "蓝队",
+        "old_rank": 2,
+        "new_rank": 1,
+        "old_points": 2,
+        "new_points": 4,
+        "delta_points": 2
+      }
+    ],
+    "pending_after_correction": [
+      {
+        "table": 3,
+        "game_id": "RS-03",
+        "winner": "W",
+        "reason": "resign"
+      }
+    ],
+    "reconcile_v2_ok": true,
+    "reconcile_final_ok": true
+  },
+  "round80": {
+    "swap_pair": {
+      "game_id": "J-SWAP-07",
+      "tables": [
+        {
+          "table": 41,
+          "black_player": "T06-P0",
+          "white_player": "T16-P0",
+          "winner": "W",
+          "winning_player": "T16-P0",
+          "points_to": "TEAM-16",
+          "note": "TEAM-06 vs TEAM-16 第一盘，T16 棋手执白胜"
+        },
+        {
+          "table": 42,
+          "black_player": "T06-P1",
+          "white_player": "T16-P1",
+          "winner": "B",
+          "winning_player": "T06-P1",
+          "points_to": "TEAM-06",
+          "note": "两队换座后第二盘共用同一局号；相对交替排座 T06-P1 改执黑并胜"
+        }
+      ],
+      "identity_key": "(table, game_id) 复合键，两桌两个独立 Session/账户"
+    },
+    "swap_checks": {
+      "composite_sessions": true,
+      "distinct_game_ids": true,
+      "shared_gid_two_accounts": true,
+      "table41_points_to_TEAM-16": true,
+      "table42_points_to_TEAM-06": true,
+      "all_streams_match_standalone_decode": true,
+      "all_slips_confirmed": true,
+      "reconciliation_ok": true,
+      "edition_count": true,
+      "total_points_160": true
+    },
+    "file_reconcile_ok": true,
+    "summary": {
+      "paper_slips": 80,
+      "paper_table_keys": 80,
+      "ledger_accounts": 80,
+      "confirmed_accounts": 80,
+      "pending_accounts": 0,
+      "edition_count": 1,
+      "delivery_count": 1,
+      "total_points_posted": 160,
+      "team_points": {
+        "TEAM-01": 8,
+        "TEAM-02": 0,
+        "TEAM-03": 8,
+        "TEAM-04": 16,
+        "TEAM-05": 8,
+        "TEAM-06": 2,
+        "TEAM-07": 8,
+        "TEAM-08": 16,
+        "TEAM-09": 8,
+        "TEAM-10": 0,
+        "TEAM-11": 8,
+        "TEAM-12": 16,
+        "TEAM-13": 8,
+        "TEAM-14": 0,
+        "TEAM-15": 8,
+        "TEAM-16": 14,
+        "TEAM-17": 8,
+        "TEAM-18": 0,
+        "TEAM-19": 8,
+        "TEAM-20": 16
+      },
+      "latest_ranking": [
+        {
+          "team_id": "TEAM-04",
+          "team_name": "第04战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 1
+        },
+        {
+          "team_id": "TEAM-08",
+          "team_name": "第08战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 2
+        },
+        {
+          "team_id": "TEAM-12",
+          "team_name": "第12战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 3
+        },
+        {
+          "team_id": "TEAM-20",
+          "team_name": "第20战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 4
+        },
+        {
+          "team_id": "TEAM-16",
+          "team_name": "第16战队",
+          "played": 8,
+          "wins": 7,
+          "losses": 1,
+          "draws": 0,
+          "points": 14,
+          "boards": 8,
+          "rank": 5
+        },
+        {
+          "team_id": "TEAM-01",
+          "team_name": "第01战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 6
+        },
+        {
+          "team_id": "TEAM-03",
+          "team_name": "第03战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 7
+        },
+        {
+          "team_id": "TEAM-05",
+          "team_name": "第05战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 8
+        },
+        {
+          "team_id": "TEAM-07",
+          "team_name": "第07战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 9
+        },
+        {
+          "team_id": "TEAM-09",
+          "team_name": "第09战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 10
+        },
+        {
+          "team_id": "TEAM-11",
+          "team_name": "第11战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 11
+        },
+        {
+          "team_id": "TEAM-13",
+          "team_name": "第13战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 12
+        },
+        {
+          "team_id": "TEAM-15",
+          "team_name": "第15战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 13
+        },
+        {
+          "team_id": "TEAM-17",
+          "team_name": "第17战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 14
+        },
+        {
+          "team_id": "TEAM-19",
+          "team_name": "第19战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 15
+        },
+        {
+          "team_id": "TEAM-06",
+          "team_name": "第06战队",
+          "played": 8,
+          "wins": 1,
+          "losses": 7,
+          "draws": 0,
+          "points": 2,
+          "boards": 8,
+          "rank": 16
+        },
+        {
+          "team_id": "TEAM-02",
+          "team_name": "第02战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 17
+        },
+        {
+          "team_id": "TEAM-10",
+          "team_name": "第10战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 18
+        },
+        {
+          "team_id": "TEAM-14",
+          "team_name": "第14战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 19
+        },
+        {
+          "team_id": "TEAM-18",
+          "team_name": "第18战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 20
+        }
+      ]
+    }
+  },
+  "perf": {
+    "n": 120,
+    "wall_s": 0.05089883400069084,
+    "throughput_per_s": 2357.6178581688387,
+    "latency_ms": {
+      "p50": 0.37604200770147145,
+      "p95": 0.5578419943049084,
+      "p99": 0.7454085443168882,
+      "max": 2.7372920012567192,
+      "mean": 0.42401909122418147
+    },
+    "all_corrected": true,
+    "edition_count": 120,
+    "audience_count": 120,
+    "cpu_count": 10
+  }
+}

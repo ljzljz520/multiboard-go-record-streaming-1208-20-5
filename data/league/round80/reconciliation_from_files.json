@@ -1,0 +1,1639 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "roster-references-complete",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "paper-and-confirmed-ledger-keys-match",
+      "ok": true,
+      "detail": {
+        "paper_only": [],
+        "confirmed_without_paper": []
+      }
+    },
+    {
+      "name": "pending-signature-tables-have-no-paper",
+      "ok": true,
+      "detail": {
+        "pending": [],
+        "open_unterminal": []
+      }
+    },
+    {
+      "name": "table 1 game J-001: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-001-1",
+        "paper": "PAPER-001-1"
+      }
+    },
+    {
+      "name": "table 1 game J-001: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 2 game J-002: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-002-1",
+        "paper": "PAPER-002-1"
+      }
+    },
+    {
+      "name": "table 2 game J-002: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 3 game J-003: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-003-1",
+        "paper": "PAPER-003-1"
+      }
+    },
+    {
+      "name": "table 3 game J-003: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 4 game J-004: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-004-1",
+        "paper": "PAPER-004-1"
+      }
+    },
+    {
+      "name": "table 4 game J-004: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 5 game J-005: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-005-1",
+        "paper": "PAPER-005-1"
+      }
+    },
+    {
+      "name": "table 5 game J-005: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 6 game J-006: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-006-1",
+        "paper": "PAPER-006-1"
+      }
+    },
+    {
+      "name": "table 6 game J-006: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 7 game J-007: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-007-1",
+        "paper": "PAPER-007-1"
+      }
+    },
+    {
+      "name": "table 7 game J-007: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 8 game J-008: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-008-1",
+        "paper": "PAPER-008-1"
+      }
+    },
+    {
+      "name": "table 8 game J-008: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 9 game J-009: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-009-1",
+        "paper": "PAPER-009-1"
+      }
+    },
+    {
+      "name": "table 9 game J-009: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 10 game J-010: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-010-1",
+        "paper": "PAPER-010-1"
+      }
+    },
+    {
+      "name": "table 10 game J-010: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 11 game J-011: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-011-1",
+        "paper": "PAPER-011-1"
+      }
+    },
+    {
+      "name": "table 11 game J-011: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 12 game J-012: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-012-1",
+        "paper": "PAPER-012-1"
+      }
+    },
+    {
+      "name": "table 12 game J-012: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 13 game J-013: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-013-1",
+        "paper": "PAPER-013-1"
+      }
+    },
+    {
+      "name": "table 13 game J-013: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 14 game J-014: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-014-1",
+        "paper": "PAPER-014-1"
+      }
+    },
+    {
+      "name": "table 14 game J-014: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 15 game J-015: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-015-1",
+        "paper": "PAPER-015-1"
+      }
+    },
+    {
+      "name": "table 15 game J-015: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 16 game J-016: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-016-1",
+        "paper": "PAPER-016-1"
+      }
+    },
+    {
+      "name": "table 16 game J-016: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 17 game J-017: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-017-1",
+        "paper": "PAPER-017-1"
+      }
+    },
+    {
+      "name": "table 17 game J-017: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 18 game J-018: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-018-1",
+        "paper": "PAPER-018-1"
+      }
+    },
+    {
+      "name": "table 18 game J-018: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 19 game J-019: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-019-1",
+        "paper": "PAPER-019-1"
+      }
+    },
+    {
+      "name": "table 19 game J-019: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 20 game J-020: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-020-1",
+        "paper": "PAPER-020-1"
+      }
+    },
+    {
+      "name": "table 20 game J-020: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 21 game J-021: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-021-1",
+        "paper": "PAPER-021-1"
+      }
+    },
+    {
+      "name": "table 21 game J-021: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 22 game J-022: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-022-1",
+        "paper": "PAPER-022-1"
+      }
+    },
+    {
+      "name": "table 22 game J-022: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 23 game J-023: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-023-1",
+        "paper": "PAPER-023-1"
+      }
+    },
+    {
+      "name": "table 23 game J-023: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 24 game J-024: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-024-1",
+        "paper": "PAPER-024-1"
+      }
+    },
+    {
+      "name": "table 24 game J-024: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 25 game J-025: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-025-1",
+        "paper": "PAPER-025-1"
+      }
+    },
+    {
+      "name": "table 25 game J-025: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 26 game J-026: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-026-1",
+        "paper": "PAPER-026-1"
+      }
+    },
+    {
+      "name": "table 26 game J-026: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 27 game J-027: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-027-1",
+        "paper": "PAPER-027-1"
+      }
+    },
+    {
+      "name": "table 27 game J-027: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 28 game J-028: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-028-1",
+        "paper": "PAPER-028-1"
+      }
+    },
+    {
+      "name": "table 28 game J-028: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 29 game J-029: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-029-1",
+        "paper": "PAPER-029-1"
+      }
+    },
+    {
+      "name": "table 29 game J-029: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 30 game J-030: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-030-1",
+        "paper": "PAPER-030-1"
+      }
+    },
+    {
+      "name": "table 30 game J-030: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 31 game J-031: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-031-1",
+        "paper": "PAPER-031-1"
+      }
+    },
+    {
+      "name": "table 31 game J-031: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 32 game J-032: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-032-1",
+        "paper": "PAPER-032-1"
+      }
+    },
+    {
+      "name": "table 32 game J-032: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 33 game J-033: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-033-1",
+        "paper": "PAPER-033-1"
+      }
+    },
+    {
+      "name": "table 33 game J-033: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 34 game J-034: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-034-1",
+        "paper": "PAPER-034-1"
+      }
+    },
+    {
+      "name": "table 34 game J-034: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 35 game J-035: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-035-1",
+        "paper": "PAPER-035-1"
+      }
+    },
+    {
+      "name": "table 35 game J-035: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 36 game J-036: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-036-1",
+        "paper": "PAPER-036-1"
+      }
+    },
+    {
+      "name": "table 36 game J-036: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 37 game J-037: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-037-1",
+        "paper": "PAPER-037-1"
+      }
+    },
+    {
+      "name": "table 37 game J-037: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 38 game J-038: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-038-1",
+        "paper": "PAPER-038-1"
+      }
+    },
+    {
+      "name": "table 38 game J-038: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 39 game J-039: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-039-1",
+        "paper": "PAPER-039-1"
+      }
+    },
+    {
+      "name": "table 39 game J-039: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 40 game J-040: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-040-1",
+        "paper": "PAPER-040-1"
+      }
+    },
+    {
+      "name": "table 40 game J-040: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 41 game J-SWAP-07: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-041-1",
+        "paper": "PAPER-041-1"
+      }
+    },
+    {
+      "name": "table 41 game J-SWAP-07: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 42 game J-SWAP-07: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-042-1",
+        "paper": "PAPER-042-1"
+      }
+    },
+    {
+      "name": "table 42 game J-SWAP-07: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 43 game J-043: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-043-1",
+        "paper": "PAPER-043-1"
+      }
+    },
+    {
+      "name": "table 43 game J-043: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 44 game J-044: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-044-1",
+        "paper": "PAPER-044-1"
+      }
+    },
+    {
+      "name": "table 44 game J-044: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 45 game J-045: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-045-1",
+        "paper": "PAPER-045-1"
+      }
+    },
+    {
+      "name": "table 45 game J-045: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 46 game J-046: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-046-1",
+        "paper": "PAPER-046-1"
+      }
+    },
+    {
+      "name": "table 46 game J-046: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 47 game J-047: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-047-1",
+        "paper": "PAPER-047-1"
+      }
+    },
+    {
+      "name": "table 47 game J-047: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 48 game J-048: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-048-1",
+        "paper": "PAPER-048-1"
+      }
+    },
+    {
+      "name": "table 48 game J-048: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 49 game J-049: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-049-1",
+        "paper": "PAPER-049-1"
+      }
+    },
+    {
+      "name": "table 49 game J-049: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 50 game J-050: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-050-1",
+        "paper": "PAPER-050-1"
+      }
+    },
+    {
+      "name": "table 50 game J-050: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 51 game J-051: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-051-1",
+        "paper": "PAPER-051-1"
+      }
+    },
+    {
+      "name": "table 51 game J-051: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 52 game J-052: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-052-1",
+        "paper": "PAPER-052-1"
+      }
+    },
+    {
+      "name": "table 52 game J-052: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 53 game J-053: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-053-1",
+        "paper": "PAPER-053-1"
+      }
+    },
+    {
+      "name": "table 53 game J-053: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 54 game J-054: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-054-1",
+        "paper": "PAPER-054-1"
+      }
+    },
+    {
+      "name": "table 54 game J-054: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 55 game J-055: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-055-1",
+        "paper": "PAPER-055-1"
+      }
+    },
+    {
+      "name": "table 55 game J-055: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 56 game J-056: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-056-1",
+        "paper": "PAPER-056-1"
+      }
+    },
+    {
+      "name": "table 56 game J-056: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 57 game J-057: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-057-1",
+        "paper": "PAPER-057-1"
+      }
+    },
+    {
+      "name": "table 57 game J-057: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 58 game J-058: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-058-1",
+        "paper": "PAPER-058-1"
+      }
+    },
+    {
+      "name": "table 58 game J-058: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 59 game J-059: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-059-1",
+        "paper": "PAPER-059-1"
+      }
+    },
+    {
+      "name": "table 59 game J-059: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 60 game J-060: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-060-1",
+        "paper": "PAPER-060-1"
+      }
+    },
+    {
+      "name": "table 60 game J-060: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 61 game J-061: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-061-1",
+        "paper": "PAPER-061-1"
+      }
+    },
+    {
+      "name": "table 61 game J-061: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 62 game J-062: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-062-1",
+        "paper": "PAPER-062-1"
+      }
+    },
+    {
+      "name": "table 62 game J-062: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 63 game J-063: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-063-1",
+        "paper": "PAPER-063-1"
+      }
+    },
+    {
+      "name": "table 63 game J-063: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 64 game J-064: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-064-1",
+        "paper": "PAPER-064-1"
+      }
+    },
+    {
+      "name": "table 64 game J-064: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 65 game J-065: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-065-1",
+        "paper": "PAPER-065-1"
+      }
+    },
+    {
+      "name": "table 65 game J-065: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 66 game J-066: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-066-1",
+        "paper": "PAPER-066-1"
+      }
+    },
+    {
+      "name": "table 66 game J-066: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 67 game J-067: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-067-1",
+        "paper": "PAPER-067-1"
+      }
+    },
+    {
+      "name": "table 67 game J-067: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 68 game J-068: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-068-1",
+        "paper": "PAPER-068-1"
+      }
+    },
+    {
+      "name": "table 68 game J-068: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 69 game J-069: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-069-1",
+        "paper": "PAPER-069-1"
+      }
+    },
+    {
+      "name": "table 69 game J-069: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 70 game J-070: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-070-1",
+        "paper": "PAPER-070-1"
+      }
+    },
+    {
+      "name": "table 70 game J-070: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 71 game J-071: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-071-1",
+        "paper": "PAPER-071-1"
+      }
+    },
+    {
+      "name": "table 71 game J-071: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 72 game J-072: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-072-1",
+        "paper": "PAPER-072-1"
+      }
+    },
+    {
+      "name": "table 72 game J-072: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 73 game J-073: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-073-1",
+        "paper": "PAPER-073-1"
+      }
+    },
+    {
+      "name": "table 73 game J-073: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 74 game J-074: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-074-1",
+        "paper": "PAPER-074-1"
+      }
+    },
+    {
+      "name": "table 74 game J-074: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 75 game J-075: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-075-1",
+        "paper": "PAPER-075-1"
+      }
+    },
+    {
+      "name": "table 75 game J-075: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 76 game J-076: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-076-1",
+        "paper": "PAPER-076-1"
+      }
+    },
+    {
+      "name": "table 76 game J-076: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 77 game J-077: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-077-1",
+        "paper": "PAPER-077-1"
+      }
+    },
+    {
+      "name": "table 77 game J-077: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 78 game J-078: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-078-1",
+        "paper": "PAPER-078-1"
+      }
+    },
+    {
+      "name": "table 78 game J-078: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "table 79 game J-079: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-079-1",
+        "paper": "PAPER-079-1"
+      }
+    },
+    {
+      "name": "table 79 game J-079: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "W",
+        "stream": "W"
+      }
+    },
+    {
+      "name": "table 80 game J-080: current slip matches paper receipt",
+      "ok": true,
+      "detail": {
+        "ledger": "PAPER-080-1",
+        "paper": "PAPER-080-1"
+      }
+    },
+    {
+      "name": "table 80 game J-080: original slip agrees with stream result",
+      "ok": true,
+      "detail": {
+        "paper": "B",
+        "stream": "B"
+      }
+    },
+    {
+      "name": "each confirmed table has exactly one current receipt chain",
+      "ok": true,
+      "detail": {
+        "confirmed_accounts": 80,
+        "paper_keys": 80,
+        "pending_accounts": 0
+      }
+    },
+    {
+      "name": "latest audience ranking matches per-table ledger",
+      "ok": true,
+      "detail": {
+        "ledger_team_points": {
+          "TEAM-01": 8,
+          "TEAM-02": 0,
+          "TEAM-03": 8,
+          "TEAM-04": 16,
+          "TEAM-05": 8,
+          "TEAM-06": 2,
+          "TEAM-07": 8,
+          "TEAM-08": 16,
+          "TEAM-09": 8,
+          "TEAM-10": 0,
+          "TEAM-11": 8,
+          "TEAM-12": 16,
+          "TEAM-13": 8,
+          "TEAM-14": 0,
+          "TEAM-15": 8,
+          "TEAM-16": 14,
+          "TEAM-17": 8,
+          "TEAM-18": 0,
+          "TEAM-19": 8,
+          "TEAM-20": 16
+        },
+        "audience_team_points": {
+          "TEAM-04": 16,
+          "TEAM-08": 16,
+          "TEAM-12": 16,
+          "TEAM-20": 16,
+          "TEAM-16": 14,
+          "TEAM-01": 8,
+          "TEAM-03": 8,
+          "TEAM-05": 8,
+          "TEAM-07": 8,
+          "TEAM-09": 8,
+          "TEAM-11": 8,
+          "TEAM-13": 8,
+          "TEAM-15": 8,
+          "TEAM-17": 8,
+          "TEAM-19": 8,
+          "TEAM-06": 2,
+          "TEAM-02": 0,
+          "TEAM-10": 0,
+          "TEAM-14": 0,
+          "TEAM-18": 0
+        },
+        "ledger_total": 160,
+        "audience_total": 160
+      }
+    },
+    {
+      "name": "audience received every edition exactly once in order",
+      "ok": true,
+      "detail": {
+        "editions": [
+          1
+        ],
+        "deliveries": [
+          1
+        ]
+      }
+    },
+    {
+      "name": "edition payloads immutable and delivered intact",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "mismatches": [],
+  "summary": {
+    "paper_slips": 80,
+    "paper_table_keys": 80,
+    "ledger_accounts": 80,
+    "confirmed_accounts": 80,
+    "pending_accounts": 0,
+    "edition_count": 1,
+    "delivery_count": 1,
+    "total_points_posted": 160,
+    "team_points": {
+      "TEAM-01": 8,
+      "TEAM-02": 0,
+      "TEAM-03": 8,
+      "TEAM-04": 16,
+      "TEAM-05": 8,
+      "TEAM-06": 2,
+      "TEAM-07": 8,
+      "TEAM-08": 16,
+      "TEAM-09": 8,
+      "TEAM-10": 0,
+      "TEAM-11": 8,
+      "TEAM-12": 16,
+      "TEAM-13": 8,
+      "TEAM-14": 0,
+      "TEAM-15": 8,
+      "TEAM-16": 14,
+      "TEAM-17": 8,
+      "TEAM-18": 0,
+      "TEAM-19": 8,
+      "TEAM-20": 16
+    },
+    "latest_ranking": [
+      {
+        "team_id": "TEAM-04",
+        "team_name": "第04战队",
+        "played": 8,
+        "wins": 8,
+        "losses": 0,
+        "draws": 0,
+        "points": 16,
+        "boards": 8,
+        "rank": 1
+      },
+      {
+        "team_id": "TEAM-08",
+        "team_name": "第08战队",
+        "played": 8,
+        "wins": 8,
+        "losses": 0,
+        "draws": 0,
+        "points": 16,
+        "boards": 8,
+        "rank": 2
+      },
+      {
+        "team_id": "TEAM-12",
+        "team_name": "第12战队",
+        "played": 8,
+        "wins": 8,
+        "losses": 0,
+        "draws": 0,
+        "points": 16,
+        "boards": 8,
+        "rank": 3
+      },
+      {
+        "team_id": "TEAM-20",
+        "team_name": "第20战队",
+        "played": 8,
+        "wins": 8,
+        "losses": 0,
+        "draws": 0,
+        "points": 16,
+        "boards": 8,
+        "rank": 4
+      },
+      {
+        "team_id": "TEAM-16",
+        "team_name": "第16战队",
+        "played": 8,
+        "wins": 7,
+        "losses": 1,
+        "draws": 0,
+        "points": 14,
+        "boards": 8,
+        "rank": 5
+      },
+      {
+        "team_id": "TEAM-01",
+        "team_name": "第01战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 6
+      },
+      {
+        "team_id": "TEAM-03",
+        "team_name": "第03战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 7
+      },
+      {
+        "team_id": "TEAM-05",
+        "team_name": "第05战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 8
+      },
+      {
+        "team_id": "TEAM-07",
+        "team_name": "第07战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 9
+      },
+      {
+        "team_id": "TEAM-09",
+        "team_name": "第09战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 10
+      },
+      {
+        "team_id": "TEAM-11",
+        "team_name": "第11战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 11
+      },
+      {
+        "team_id": "TEAM-13",
+        "team_name": "第13战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 12
+      },
+      {
+        "team_id": "TEAM-15",
+        "team_name": "第15战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 13
+      },
+      {
+        "team_id": "TEAM-17",
+        "team_name": "第17战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 14
+      },
+      {
+        "team_id": "TEAM-19",
+        "team_name": "第19战队",
+        "played": 8,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "points": 8,
+        "boards": 8,
+        "rank": 15
+      },
+      {
+        "team_id": "TEAM-06",
+        "team_name": "第06战队",
+        "played": 8,
+        "wins": 1,
+        "losses": 7,
+        "draws": 0,
+        "points": 2,
+        "boards": 8,
+        "rank": 16
+      },
+      {
+        "team_id": "TEAM-02",
+        "team_name": "第02战队",
+        "played": 8,
+        "wins": 0,
+        "losses": 8,
+        "draws": 0,
+        "points": 0,
+        "boards": 8,
+        "rank": 17
+      },
+      {
+        "team_id": "TEAM-10",
+        "team_name": "第10战队",
+        "played": 8,
+        "wins": 0,
+        "losses": 8,
+        "draws": 0,
+        "points": 0,
+        "boards": 8,
+        "rank": 18
+      },
+      {
+        "team_id": "TEAM-14",
+        "team_name": "第14战队",
+        "played": 8,
+        "wins": 0,
+        "losses": 8,
+        "draws": 0,
+        "points": 0,
+        "boards": 8,
+        "rank": 19
+      },
+      {
+        "team_id": "TEAM-18",
+        "team_name": "第18战队",
+        "played": 8,
+        "wins": 0,
+        "losses": 8,
+        "draws": 0,
+        "points": 0,
+        "boards": 8,
+        "rank": 20
+      }
+    ]
+  }
+}

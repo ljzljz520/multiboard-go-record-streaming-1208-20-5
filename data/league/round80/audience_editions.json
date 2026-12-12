@@ -1,0 +1,463 @@
+{
+  "editions": [
+    {
+      "version": 1,
+      "ledger_seq": 160,
+      "reason": "第80桌联赛轮次正式团体排名公示",
+      "trigger": "round80-referee",
+      "issued_at": 105988.021324837,
+      "rows": [
+        {
+          "team_id": "TEAM-04",
+          "team_name": "第04战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 1
+        },
+        {
+          "team_id": "TEAM-08",
+          "team_name": "第08战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 2
+        },
+        {
+          "team_id": "TEAM-12",
+          "team_name": "第12战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 3
+        },
+        {
+          "team_id": "TEAM-20",
+          "team_name": "第20战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 4
+        },
+        {
+          "team_id": "TEAM-16",
+          "team_name": "第16战队",
+          "played": 8,
+          "wins": 7,
+          "losses": 1,
+          "draws": 0,
+          "points": 14,
+          "boards": 8,
+          "rank": 5
+        },
+        {
+          "team_id": "TEAM-01",
+          "team_name": "第01战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 6
+        },
+        {
+          "team_id": "TEAM-03",
+          "team_name": "第03战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 7
+        },
+        {
+          "team_id": "TEAM-05",
+          "team_name": "第05战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 8
+        },
+        {
+          "team_id": "TEAM-07",
+          "team_name": "第07战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 9
+        },
+        {
+          "team_id": "TEAM-09",
+          "team_name": "第09战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 10
+        },
+        {
+          "team_id": "TEAM-11",
+          "team_name": "第11战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 11
+        },
+        {
+          "team_id": "TEAM-13",
+          "team_name": "第13战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 12
+        },
+        {
+          "team_id": "TEAM-15",
+          "team_name": "第15战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 13
+        },
+        {
+          "team_id": "TEAM-17",
+          "team_name": "第17战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 14
+        },
+        {
+          "team_id": "TEAM-19",
+          "team_name": "第19战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 15
+        },
+        {
+          "team_id": "TEAM-06",
+          "team_name": "第06战队",
+          "played": 8,
+          "wins": 1,
+          "losses": 7,
+          "draws": 0,
+          "points": 2,
+          "boards": 8,
+          "rank": 16
+        },
+        {
+          "team_id": "TEAM-02",
+          "team_name": "第02战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 17
+        },
+        {
+          "team_id": "TEAM-10",
+          "team_name": "第10战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 18
+        },
+        {
+          "team_id": "TEAM-14",
+          "team_name": "第14战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 19
+        },
+        {
+          "team_id": "TEAM-18",
+          "team_name": "第18战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 20
+        }
+      ],
+      "rows_hash": "e5e2a059525b4be24176dc2d93fb8139022ffe077535b4902f146d8f2a142357"
+    }
+  ],
+  "deliveries": [
+    {
+      "version": 1,
+      "rows_hash": "e5e2a059525b4be24176dc2d93fb8139022ffe077535b4902f146d8f2a142357",
+      "rows": [
+        {
+          "team_id": "TEAM-04",
+          "team_name": "第04战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 1
+        },
+        {
+          "team_id": "TEAM-08",
+          "team_name": "第08战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 2
+        },
+        {
+          "team_id": "TEAM-12",
+          "team_name": "第12战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 3
+        },
+        {
+          "team_id": "TEAM-20",
+          "team_name": "第20战队",
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "draws": 0,
+          "points": 16,
+          "boards": 8,
+          "rank": 4
+        },
+        {
+          "team_id": "TEAM-16",
+          "team_name": "第16战队",
+          "played": 8,
+          "wins": 7,
+          "losses": 1,
+          "draws": 0,
+          "points": 14,
+          "boards": 8,
+          "rank": 5
+        },
+        {
+          "team_id": "TEAM-01",
+          "team_name": "第01战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 6
+        },
+        {
+          "team_id": "TEAM-03",
+          "team_name": "第03战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 7
+        },
+        {
+          "team_id": "TEAM-05",
+          "team_name": "第05战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 8
+        },
+        {
+          "team_id": "TEAM-07",
+          "team_name": "第07战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 9
+        },
+        {
+          "team_id": "TEAM-09",
+          "team_name": "第09战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 10
+        },
+        {
+          "team_id": "TEAM-11",
+          "team_name": "第11战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 11
+        },
+        {
+          "team_id": "TEAM-13",
+          "team_name": "第13战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 12
+        },
+        {
+          "team_id": "TEAM-15",
+          "team_name": "第15战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 13
+        },
+        {
+          "team_id": "TEAM-17",
+          "team_name": "第17战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 14
+        },
+        {
+          "team_id": "TEAM-19",
+          "team_name": "第19战队",
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "draws": 0,
+          "points": 8,
+          "boards": 8,
+          "rank": 15
+        },
+        {
+          "team_id": "TEAM-06",
+          "team_name": "第06战队",
+          "played": 8,
+          "wins": 1,
+          "losses": 7,
+          "draws": 0,
+          "points": 2,
+          "boards": 8,
+          "rank": 16
+        },
+        {
+          "team_id": "TEAM-02",
+          "team_name": "第02战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 17
+        },
+        {
+          "team_id": "TEAM-10",
+          "team_name": "第10战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 18
+        },
+        {
+          "team_id": "TEAM-14",
+          "team_name": "第14战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 19
+        },
+        {
+          "team_id": "TEAM-18",
+          "team_name": "第18战队",
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "draws": 0,
+          "points": 0,
+          "boards": 8,
+          "rank": 20
+        }
+      ],
+      "delivered_at": 105988.021324837
+    }
+  ]
+}
